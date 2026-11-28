@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-27T18:51:24.648Z",
+  "generatedAt": "2026-11-28T16:20:20.913Z",
   "covers": {
+    "jump space": {
+      "appid": 1757300,
+      "name": "Jump Space",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1757300/d997ec2fb9ac63827f1f697988dd32f43ea9296a/header.jpg?t=1789645435",
+      "verified": true
+    },
+    "jump-space-mx0m8epr": {
+      "appid": 1757300,
+      "name": "Jump Space",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1757300/d997ec2fb9ac63827f1f697988dd32f43ea9296a/header.jpg?t=1789645435",
+      "verified": true
+    },
+    "islands of insight": {
+      "appid": 2071500,
+      "name": "Islands of Insight",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2071500/header.jpg?t=1730308751",
+      "verified": true
+    },
+    "islands-of-insight-mx0m7ysp": {
+      "appid": 2071500,
+      "name": "Islands of Insight",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2071500/header.jpg?t=1730308751",
+      "verified": true
+    },
+    "star traders frontier": {
+      "appid": 335620,
+      "name": "Star Traders: Frontiers",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335620/header.jpg?t=1745422887",
+      "verified": true
+    },
+    "star-traders-frontier-mx0m7q0x": {
+      "appid": 335620,
+      "name": "Star Traders: Frontiers",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335620/header.jpg?t=1745422887",
+      "verified": true
+    },
     "finals week": {
       "appid": 4715160,
       "name": "Finals Week ✍🏻",
@@ -3042,12 +3078,6 @@
       "appid": 269250,
       "name": "WORLD END ECONOMiCA episode.01",
       "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/269250/19ce847e1c6cfc354e981ec8db7587989ae3f088/header.jpg?t=1770345647",
-      "verified": true
-    },
-    "islands of insight": {
-      "appid": 2071500,
-      "name": "Islands of Insight",
-      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2071500/header.jpg?t=1730308751",
       "verified": true
     },
     "islands-of-insight-97": {
