@@ -1,6 +1,6 @@
 {
-  "version": 1795882705676,
-  "exportedAt": "2026-11-28T16:18:25.676Z",
+  "version": 1795882713914,
+  "exportedAt": "2026-11-28T16:18:33.914Z",
   "note": "Committed from the Leon's Game Reviews app.",
   "games": [
     {
@@ -1326,7 +1326,7 @@
     {
       "id": "captain-of-industry-6",
       "title": "captain of industry",
-      "status": "Playing",
+      "status": "On Hold",
       "rating": null,
       "date": null,
       "feelings": null
