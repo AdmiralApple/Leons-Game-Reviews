@@ -1,6 +1,6 @@
 {
-  "version": 1795805451795,
-  "exportedAt": "2026-11-27T18:50:51.795Z",
+  "version": 1795882705676,
+  "exportedAt": "2026-11-28T16:18:25.676Z",
   "note": "Committed from the Leon's Game Reviews app.",
   "games": [
     {
@@ -868,11 +868,11 @@
       "id": "digimon-story-time-stranger-mpz7ff16"
     },
     {
-      "status": "Playing",
+      "status": "Dropped",
       "title": "ABI-DOS",
-      "rating": null,
-      "date": null,
-      "feelings": null,
+      "rating": 5,
+      "date": "2026-11-28",
+      "feelings": "While a great concept and good UI, it just doesnt have that Zachtronics charm",
       "id": "abi-dos-mpz7f82f"
     },
     {
