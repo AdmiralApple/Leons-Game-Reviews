@@ -1,8 +1,16 @@
 {
-  "version": 1795882783947,
-  "exportedAt": "2026-11-28T16:19:43.947Z",
+  "version": 1795882826890,
+  "exportedAt": "2026-11-28T16:20:26.890Z",
   "note": "Committed from the Leon's Game Reviews app.",
   "games": [
+    {
+      "status": "Dropped",
+      "title": "Idling Gears",
+      "rating": 4,
+      "date": "2026-11-28",
+      "feelings": "The gear mechanic gets old fast, and feels under-utilized as a concept.",
+      "id": "idling-gears-mx0m9ip3"
+    },
     {
       "status": "Playing",
       "title": "Jump Space",
