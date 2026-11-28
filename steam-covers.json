@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T16:20:20.913Z",
+  "generatedAt": "2026-11-28T16:21:02.604Z",
   "covers": {
+    "idling gears": {
+      "appid": 2285820,
+      "name": "Idling Gears",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2285820/header.jpg?t=1792621975",
+      "verified": true
+    },
+    "idling-gears-mx0m9ip3": {
+      "appid": 2285820,
+      "name": "Idling Gears",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2285820/header.jpg?t=1792621975",
+      "verified": true
+    },
     "jump space": {
       "appid": 1757300,
       "name": "Jump Space",
