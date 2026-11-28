@@ -1,6 +1,6 @@
 {
-  "version": 1795882713914,
-  "exportedAt": "2026-11-28T16:18:33.914Z",
+  "version": 1795882720858,
+  "exportedAt": "2026-11-28T16:18:40.858Z",
   "note": "Committed from the Leon's Game Reviews app.",
   "games": [
     {
@@ -212,7 +212,7 @@
       "id": "bravely-default-mr4gxljr"
     },
     {
-      "status": "Playing",
+      "status": "On Hold",
       "title": "Chrono Trigger",
       "rating": null,
       "date": null,
@@ -1382,7 +1382,7 @@
     {
       "id": "fae-tactics-13",
       "title": "fae tactics",
-      "status": "Playing",
+      "status": "On Hold",
       "rating": null,
       "date": null,
       "feelings": null
