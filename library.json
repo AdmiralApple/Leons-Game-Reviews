@@ -1,6 +1,6 @@
 {
-  "version": 1796762226783,
-  "exportedAt": "2026-12-08T20:37:06.783Z",
+  "version": 1796762379460,
+  "exportedAt": "2026-12-08T20:39:39.460Z",
   "note": "Committed from the Leon's Game Reviews app.",
   "games": [
     {
@@ -292,11 +292,11 @@
       "id": "a-plague-tale-innocence-mqyb95l6"
     },
     {
-      "status": "Plan to",
+      "status": "Completed",
       "title": "The Invincible",
-      "rating": null,
-      "date": null,
-      "feelings": null,
+      "rating": 8,
+      "date": "2026-12-08",
+      "feelings": "Beautiful journey. Its video games like these that I consider some of the highest forms of art. Great scenery, great dialogue, fun story.",
       "id": "the-invincible-mqyb926m"
     },
     {
