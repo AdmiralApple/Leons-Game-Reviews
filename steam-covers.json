@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T16:21:02.604Z",
+  "generatedAt": "2026-12-08T20:33:48.934Z",
   "covers": {
+    "scritchy scratchy": {
+      "appid": 3948120,
+      "name": "Scritchy Scratchy",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3948120/dc726b9c35076bb0bfbf63a664bbf61638cbc2ab/header_alt_assets_0.jpg?t=1794326919",
+      "verified": true
+    },
+    "scritchy-scratchy-mxf5ovqj": {
+      "appid": 3948120,
+      "name": "Scritchy Scratchy",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3948120/dc726b9c35076bb0bfbf63a664bbf61638cbc2ab/header_alt_assets_0.jpg?t=1794326919",
+      "verified": true
+    },
     "idling gears": {
       "appid": 2285820,
       "name": "Idling Gears",
@@ -2207,13 +2219,13 @@
     "drg survivor": {
       "appid": 2321470,
       "name": "Deep Rock Galactic: Survivor",
-      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321470/0e8c1c1b24117b18cf37cac700440a836249a79b/header_alt_assets_13.jpg?t=1794920587",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321470/header.jpg?t=1794920587",
       "verified": true
     },
     "drg-survivor-21": {
       "appid": 2321470,
       "name": "Deep Rock Galactic: Survivor",
-      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321470/0e8c1c1b24117b18cf37cac700440a836249a79b/header_alt_assets_13.jpg?t=1794920587",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321470/header.jpg?t=1794920587",
       "verified": true
     },
     "red dead redemption 2": {
@@ -2255,13 +2267,13 @@
     "city game studio": {
       "appid": 726840,
       "name": "City Game Studio: Your Game Dev Adventure Begins",
-      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/726840/87c8f6901c5fc151b8b9bbb452cfcc21aee211c8/header.jpg?t=1795510915",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/726840/d0d8ecec10628e5e78f1b96971a4f2ec4e5667bc/header_alt_assets_19.jpg?t=1795510915",
       "verified": true
     },
     "city-game-studio-25": {
       "appid": 726840,
       "name": "City Game Studio: Your Game Dev Adventure Begins",
-      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/726840/87c8f6901c5fc151b8b9bbb452cfcc21aee211c8/header.jpg?t=1795510915",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/726840/d0d8ecec10628e5e78f1b96971a4f2ec4e5667bc/header_alt_assets_19.jpg?t=1795510915",
       "verified": true
     },
     "the drifter": {
@@ -3221,13 +3233,13 @@
     "trucking simulator 2": {
       "appid": 227300,
       "name": "Euro Truck Simulator 2",
-      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1794502925",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1796640432",
       "verified": true
     },
     "trucking-simulator-2-108": {
       "appid": 227300,
       "name": "Euro Truck Simulator 2",
-      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1794502925",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1796640432",
       "verified": true
     },
     "card hunter": {
