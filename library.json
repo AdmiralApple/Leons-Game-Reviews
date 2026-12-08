@@ -1,6 +1,6 @@
 {
-  "version": 1796762199627,
-  "exportedAt": "2026-12-08T20:36:39.627Z",
+  "version": 1796762208505,
+  "exportedAt": "2026-12-08T20:36:48.505Z",
   "note": "Committed from the Leon's Game Reviews app.",
   "games": [
     {
@@ -846,7 +846,7 @@
     {
       "status": "Completed",
       "title": "Passpartout: The Starving Artist",
-      "rating": 5,
+      "rating": 4,
       "date": "2019-03-17",
       "feelings": "Cute and creative little drawing game.  Not much content tho.",
       "id": "passpartout-the-starving-artist-mq1knc6j"
