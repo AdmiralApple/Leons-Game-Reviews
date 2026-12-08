@@ -1,12 +1,12 @@
 {
-  "version": 1796761982802,
-  "exportedAt": "2026-12-08T20:33:02.802Z",
+  "version": 1796762047132,
+  "exportedAt": "2026-12-08T20:34:07.132Z",
   "note": "Committed from the Leon's Game Reviews app.",
   "games": [
     {
       "status": "Completed",
       "title": "Scritchy Scratchy",
-      "rating": 8,
+      "rating": 6,
       "date": "2026-12-08",
       "feelings": "A well made incremental with nice graphics and a fun gameplay loop.  While it does begin to get a little repetitive, the game doesnt drag on so long that it becomes a problem.  Overall an enjoyable experience.",
       "id": "scritchy-scratchy-mxf5ovqj"
