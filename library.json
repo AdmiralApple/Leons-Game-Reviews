@@ -1,6 +1,6 @@
 {
-  "version": 1796762215477,
-  "exportedAt": "2026-12-08T20:36:55.477Z",
+  "version": 1796762226783,
+  "exportedAt": "2026-12-08T20:37:06.783Z",
   "note": "Committed from the Leon's Game Reviews app.",
   "games": [
     {
@@ -14,7 +14,7 @@
     {
       "status": "Dropped",
       "title": "Idling Gears",
-      "rating": 4,
+      "rating": 3,
       "date": "2026-11-28",
       "feelings": "The gear mechanic gets old fast, and feels under-utilized as a concept.",
       "id": "idling-gears-mx0m9ip3"
@@ -910,7 +910,7 @@
     {
       "status": "Dropped",
       "title": "ABI-DOS",
-      "rating": 5,
+      "rating": 4,
       "date": "2026-11-28",
       "feelings": "While a great concept and good UI, it just doesnt have that Zachtronics charm",
       "id": "abi-dos-mpz7f82f"
