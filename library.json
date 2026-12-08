@@ -1,6 +1,6 @@
 {
-  "version": 1796762208505,
-  "exportedAt": "2026-12-08T20:36:48.505Z",
+  "version": 1796762215477,
+  "exportedAt": "2026-12-08T20:36:55.477Z",
   "note": "Committed from the Leon's Game Reviews app.",
   "games": [
     {
@@ -38,7 +38,7 @@
     {
       "status": "Completed",
       "title": "Star Traders: Frontier",
-      "rating": null,
+      "rating": 8,
       "date": "2026-12-08",
       "feelings": "A very well made game with plenty of in-depth systems, good world building, plenty of strategies.\nMy only complaint is that the main story is too short.  I dont feel motivated to play after that because then the goal is simply to \"not die\" and I dont find that fun.  BUT it does have replayability so that helps a bit, but it does mean i do not get to see any of the late game builds a ship could have.  Also, you start with a large ship and im not sure why youd start with a smaller one?  Or why youd want to buy a smaller one.  And if there is a reason, then why would you save up for a bigger ship?  Many questions.",
       "id": "star-traders-frontier-mx0m7q0x"
